@@ -121,7 +121,7 @@ docker run --rm -p 8080:8080 -e PORT=8080 calendar-slot-code:local
 
 Для Render в репозитории лежит Blueprint `render.yaml`: web-сервис `runtime: docker` на бесплатном плане, сборка из `Dockerfile`, health check `/health`; Render сам передаёт `PORT`.
 
-Публичный стенд: <https://cal-com-qixs.onrender.com/> — web-сервис `cal-com` на Render (Docker, бесплатный план, автодеплой из `main` по `render.yaml`, запуск по `PORT`, health check `/health`).
+Публичный стенд: <https://cal-com-qixs.onrender.com/> — web-сервис `cal-com` на Render (Docker, бесплатный план, ветка `main`, запуск по `PORT`, health check `/health`).
 
 Ограничение хранения данных: типы встреч и записи хранятся в памяти процесса. Перезапуск контейнера или сервиса (в том числе перезапуск после сна бесплатного тарифа Render) сбрасывает все созданные типы встреч и записи.
 
