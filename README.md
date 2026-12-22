@@ -6,7 +6,7 @@
 
 Учебный проект Хекслета: https://ru.hexlet.io/programs/ai-for-developers
 Как это должно работать: https://files.hexlet.app/a/2ipc5m
-Опубликованный сервис: https://yupg24-ip-13-143-179-63.tunnelmole.net/
+Опубликованный сервис: https://cal-com-qixs.onrender.com/
 
 ## Стек
 
@@ -121,6 +121,8 @@ docker run --rm -p 8080:8080 -e PORT=8080 calendar-slot-code:local
 
 Для Render в репозитории лежит Blueprint `render.yaml`: web-сервис `runtime: docker` на бесплатном плане, сборка из `Dockerfile`, health check `/health`; Render сам передаёт `PORT`.
 
+Публичный стенд: <https://cal-com-qixs.onrender.com/> — web-сервис `cal-com` на Render (Docker, бесплатный план, автодеплой из `main` по `render.yaml`, запуск по `PORT`, health check `/health`).
+
 Ограничение хранения данных: типы встреч и записи хранятся в памяти процесса. Перезапуск контейнера или сервиса (в том числе перезапуск после сна бесплатного тарифа Render) сбрасывает все созданные типы встреч и записи.
 
 ### MCP-сервер Render в OpenCode
@@ -137,6 +139,10 @@ docker run --rm -p 8080:8080 -e PORT=8080 calendar-slot-code:local
 ## Ссылки
 
 - Репозиторий: <https://github.com/AgamirzoevR/ai-for-developers-project-386>
+- История работы в `cal-com`:
+  - карта решений: <https://github.com/AgamirzoevR/cal-com/issues/1> (редиректит на перенесённый [#2](https://github.com/AgamirzoevR/ai-for-developers-project-386/issues/2));
+  - спецификация: <https://github.com/AgamirzoevR/cal-com/issues/14> (редиректит на перенесённый [#15](https://github.com/AgamirzoevR/ai-for-developers-project-386/issues/15));
+  - PR реализации: <https://github.com/AgamirzoevR/cal-com/pull/27>.
 - История проектирования (карта решений, спецификация, тикеты): <https://github.com/AgamirzoevR/ai-for-developers-project-386/issues>.
 - Словарь предметной области: `GLOSSARY.md`.
 - Архитектурные решения: `docs/adr/`.
