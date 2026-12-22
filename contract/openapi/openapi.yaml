@@ -312,6 +312,11 @@ components:
           type: array
           items:
             $ref: '#/components/schemas/DaySlots'
+      description: |-
+        Параметры бронирования: часовой пояс Europe/Moscow (UTC+3),
+        рабочие часы Пн–Пт 09:00–18:00, окно записи — 14 календарных дней
+        начиная с сегодняшнего дня по часовому поясу владельца.
+        Слот и шаг стартов равны длительности выбранного типа встречи.
     WorkingHours:
       type: object
       required:
