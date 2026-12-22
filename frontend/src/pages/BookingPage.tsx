@@ -5,6 +5,7 @@ import { listMeetingTypes, type MeetingType } from '@/api/generated'
 import { HomeLink } from '@/components/HomeLink'
 import { Button } from '@/components/ui/button'
 import { Card, CardContent, CardHeader } from '@/components/ui/card'
+import { linkClassName } from '@/lib/styles'
 
 type CatalogState =
   | { status: 'loading' }
@@ -74,7 +75,10 @@ function BookingPage() {
               <p className="text-muted-foreground">
                 Владелец ещё не создал ни одного типа встречи. Загляните позже.
               </p>
-              <div>
+              <div className="flex flex-wrap items-center gap-4">
+                <Link to="/owner" className={linkClassName}>
+                  Создать тип встречи
+                </Link>
                 <HomeLink />
               </div>
             </div>
